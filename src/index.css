@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+*{
+  font-family: Josefin Sans;
+  box-sizing: border-box;
+}
